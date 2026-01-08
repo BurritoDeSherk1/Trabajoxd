@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15"
+      alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.mavenproject1.PrimaryController">
+
+    <Label fx:id="timeLabel"
+           text="00:00"
+           style="-fx-font-size: 36px;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="startBtn" text="Iniciar experimento" onAction="#start"/>
+        <Button fx:id="pauseBtn" text="Pausar medición" onAction="#pause"/>
+        <Button fx:id="resetBtn" text="Reiniciar" onAction="#reset"/>
+    </HBox>
+
+</VBox>
